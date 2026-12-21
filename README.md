@@ -19,10 +19,14 @@ No account, no tracking, no cloud: all data stays on your device.
 
 [![Download APK](https://img.shields.io/badge/Download-APK-3d8bff?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ysahl1/BirthdayKeep/releases/latest/download/BirthdayKeep-arm64-v8a.apk)
 [![Get it on IzzyOnDroid](https://img.shields.io/badge/Get%20it%20on-IzzyOnDroid-2e7d32?style=for-the-badge&logo=fdroid&logoColor=white)](https://apt.izzysoft.de/packages/com.ysahl1.birthdaykeep)<br>
+[![Get it on Obtainium](https://img.shields.io/badge/Get%20it%20on-Obtainium-6a1b9a?style=for-the-badge&logo=obtainium&logoColor=white)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/ysahl1/BirthdayKeep)
 [![Get it on F-Droid](https://img.shields.io/badge/Get%20it%20on-F--Droid-1976d2?style=for-the-badge&logo=fdroid&logoColor=white)](https://f-droid.org/packages/com.ysahl1.birthdaykeep/)
 
 **APK:** tap the button, confirm the download, open the file and allow
 "Install unknown apps" for your browser once.
+
+**Obtainium:** installs the app straight from the GitHub releases and keeps it
+up to date. Tap the button on your phone with Obtainium installed.
 
 **IzzyOnDroid / F-Droid:** get automatic updates. Droid-ify and Neo Store come
 with the IzzyOnDroid repository; in the F-Droid app, add it under
