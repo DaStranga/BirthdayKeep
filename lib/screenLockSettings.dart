@@ -1,9 +1,9 @@
-import 'package:BirthdayMarker/l10n/appStrings.dart';
-import 'package:BirthdayMarker/screens/pinPad.dart';
-import 'package:BirthdayMarker/services/appSettings.dart';
-import 'package:BirthdayMarker/services/biometricService.dart';
-import 'package:BirthdayMarker/stretchListView.dart';
-import 'package:BirthdayMarker/feedback.dart';
+import 'package:birthdaykeep/l10n/appStrings.dart';
+import 'package:birthdaykeep/screens/pinPad.dart';
+import 'package:birthdaykeep/services/appSettings.dart';
+import 'package:birthdaykeep/services/biometricService.dart';
+import 'package:birthdaykeep/stretchListView.dart';
+import 'package:birthdaykeep/feedback.dart';
 import 'package:flutter/material.dart';
 
 // Wer eine aktive Sperre ändert, ausschaltet oder zurücksetzt, muss sie

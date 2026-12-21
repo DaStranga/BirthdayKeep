@@ -1,7 +1,7 @@
 import 'dart:convert';
-import 'package:BirthdayMarker/main.dart';
-import 'package:BirthdayMarker/services/homeIntegration.dart';
-import 'package:BirthdayMarker/services/notificationService.dart';
+import 'package:birthdaykeep/main.dart';
+import 'package:birthdaykeep/services/homeIntegration.dart';
+import 'package:birthdaykeep/services/notificationService.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 class BirthdayStore {

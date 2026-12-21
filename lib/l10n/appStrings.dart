@@ -1,4 +1,4 @@
-import 'package:BirthdayMarker/services/homeIntegration.dart';
+import 'package:birthdaykeep/services/homeIntegration.dart';
 import 'package:flutter/material.dart';
 
 /* =========================
@@ -394,5 +394,5 @@ class AppStrings {
       _t('Vom gleichen Entwickler', 'More from the developer');
   String get moreFromDeveloperHint =>
       _t('Weitere Projekte auf GitHub', 'More projects on GitHub');
-  String get createdBy => _t('Erstellt von ysahl1', 'Created by ysahl1');
+  String get createdBy => _t('Erstellt von DaStranga', 'Created by DaStranga');
 }

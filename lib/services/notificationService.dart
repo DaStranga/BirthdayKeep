@@ -1,10 +1,10 @@
 import 'dart:convert';
 import 'dart:io';
 import 'dart:math';
-import 'package:BirthdayMarker/l10n/appStrings.dart';
-import 'package:BirthdayMarker/main.dart';
-import 'package:BirthdayMarker/services/appSettings.dart';
-import 'package:BirthdayMarker/services/birthdayStore.dart';
+import 'package:birthdaykeep/l10n/appStrings.dart';
+import 'package:birthdaykeep/main.dart';
+import 'package:birthdaykeep/services/appSettings.dart';
+import 'package:birthdaykeep/services/birthdayStore.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 import 'package:flutter_timezone/flutter_timezone.dart';

@@ -1,1 +1,0 @@
-Erste öffentliche Version: Geburtstagsliste mit Favoriten und Wischgesten, Kalender, Erinnerungen bis 14 Tage vorher, Widgets, Kacheln im Kontrollzentrum, App-Sperre, TXT-/PDF-Export, Backup und Wiederherstellung, vier App-Icons, Dunkel- und AMOLED-Modus, Deutsch und Englisch.

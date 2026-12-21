@@ -1,7 +1,7 @@
-import 'package:BirthdayMarker/l10n/appStrings.dart';
-import 'package:BirthdayMarker/services/externalLinks.dart';
-import 'package:BirthdayMarker/stretchListView.dart';
-import 'package:BirthdayMarker/appIconImage.dart';
+import 'package:birthdaykeep/l10n/appStrings.dart';
+import 'package:birthdaykeep/services/externalLinks.dart';
+import 'package:birthdaykeep/stretchListView.dart';
+import 'package:birthdaykeep/appIconImage.dart';
 import 'package:flutter/material.dart';
 
 class _Credit {

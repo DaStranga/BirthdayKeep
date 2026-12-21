@@ -1,8 +1,8 @@
-import 'package:BirthdayMarker/l10n/appStrings.dart';
-import 'package:BirthdayMarker/feedback.dart';
-import 'package:BirthdayMarker/services/appSettings.dart';
-import 'package:BirthdayMarker/services/homeIntegration.dart';
-import 'package:BirthdayMarker/stretchListView.dart';
+import 'package:birthdaykeep/l10n/appStrings.dart';
+import 'package:birthdaykeep/feedback.dart';
+import 'package:birthdaykeep/services/appSettings.dart';
+import 'package:birthdaykeep/services/homeIntegration.dart';
+import 'package:birthdaykeep/stretchListView.dart';
 import 'package:flutter/material.dart';
 
 class BirthdayDesignSettings extends StatefulWidget {

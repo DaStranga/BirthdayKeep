@@ -1,11 +1,11 @@
-import 'package:BirthdayMarker/homePage.dart';
-import 'package:BirthdayMarker/l10n/appStrings.dart';
-import 'package:BirthdayMarker/services/appSettings.dart';
-import 'package:BirthdayMarker/services/biometricService.dart';
-import 'package:BirthdayMarker/services/birthdayStore.dart';
-import 'package:BirthdayMarker/services/homeIntegration.dart';
-import 'package:BirthdayMarker/services/notificationService.dart';
-import 'package:BirthdayMarker/screens/authLockScreen.dart';
+import 'package:birthdaykeep/homePage.dart';
+import 'package:birthdaykeep/l10n/appStrings.dart';
+import 'package:birthdaykeep/services/appSettings.dart';
+import 'package:birthdaykeep/services/biometricService.dart';
+import 'package:birthdaykeep/services/birthdayStore.dart';
+import 'package:birthdaykeep/services/homeIntegration.dart';
+import 'package:birthdaykeep/services/notificationService.dart';
+import 'package:birthdaykeep/screens/authLockScreen.dart';
 import 'package:flutter/cupertino.dart' show CupertinoPageTransitionsBuilder;
 import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
@@ -15,7 +15,7 @@ Future<void> main() async {
   await AppSettings.load();
   await BirthdayStore.instance.load();
   final lockMode = await BiometricService().getLockMode();
-  runApp(BirthdayMarkerApp(locked: lockMode != LockMode.off));
+  runApp(BirthdayKeepApp(locked: lockMode != LockMode.off));
 
   // Alles Weitere erst nach dem ersten Bild, damit die App sofort erscheint
   await WidgetsBinding.instance.endOfFrame;
@@ -76,17 +76,17 @@ class BirthdayEntry {
   }
 }
 
-class BirthdayMarkerApp extends StatefulWidget {
+class BirthdayKeepApp extends StatefulWidget {
   // Ob beim Start die App-Sperre gezeigt wird
   final bool locked;
 
-  BirthdayMarkerApp({super.key, this.locked = false});
+  BirthdayKeepApp({super.key, this.locked = false});
 
   @override
-  State<BirthdayMarkerApp> createState() => _BirthdayMarkerAppState();
+  State<BirthdayKeepApp> createState() => _BirthdayKeepAppState();
 }
 
-class _BirthdayMarkerAppState extends State<BirthdayMarkerApp> {
+class _BirthdayKeepAppState extends State<BirthdayKeepApp> {
   final AppSettings _settings = AppSettings.instance;
   late final ValueNotifier<ThemeMode> themeNotifier = ValueNotifier(
     _settings.themeMode,

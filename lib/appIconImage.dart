@@ -1,4 +1,4 @@
-import 'package:BirthdayMarker/services/homeIntegration.dart';
+import 'package:birthdaykeep/services/homeIntegration.dart';
 import 'package:flutter/material.dart';
 
 // Zeigt das App-Icon, das in Design gewählt ist

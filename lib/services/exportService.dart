@@ -1,7 +1,7 @@
 import 'dart:convert';
-import 'package:BirthdayMarker/l10n/appStrings.dart';
-import 'package:BirthdayMarker/main.dart';
-import 'package:BirthdayMarker/services/appSettings.dart';
+import 'package:birthdaykeep/l10n/appStrings.dart';
+import 'package:birthdaykeep/main.dart';
+import 'package:birthdaykeep/services/appSettings.dart';
 import 'package:file_picker/file_picker.dart';
 import 'package:flutter/material.dart' show DateUtils;
 import 'package:flutter/services.dart';

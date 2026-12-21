@@ -1,9 +1,9 @@
 import 'dart:convert';
 import 'dart:io';
 import 'dart:math';
-import 'package:BirthdayMarker/l10n/appStrings.dart';
-import 'package:BirthdayMarker/services/appSettings.dart';
-import 'package:BirthdayMarker/services/homeIntegration.dart';
+import 'package:birthdaykeep/l10n/appStrings.dart';
+import 'package:birthdaykeep/services/appSettings.dart';
+import 'package:birthdaykeep/services/homeIntegration.dart';
 import 'package:crypto/crypto.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';

@@ -1,13 +1,13 @@
-import 'package:BirthdayMarker/creditsPage.dart';
-import 'package:BirthdayMarker/l10n/appStrings.dart';
-import 'package:BirthdayMarker/services/externalLinks.dart';
-import 'package:BirthdayMarker/stretchListView.dart';
-import 'package:BirthdayMarker/appIconImage.dart';
+import 'package:birthdaykeep/creditsPage.dart';
+import 'package:birthdaykeep/l10n/appStrings.dart';
+import 'package:birthdaykeep/services/externalLinks.dart';
+import 'package:birthdaykeep/stretchListView.dart';
+import 'package:birthdaykeep/appIconImage.dart';
 import 'package:flutter/material.dart';
 import 'package:package_info_plus/package_info_plus.dart';
 
-class aboutBirthdayMarkerPage extends StatelessWidget {
-  const aboutBirthdayMarkerPage({super.key});
+class aboutBirthdayKeepPage extends StatelessWidget {
+  const aboutBirthdayKeepPage({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -16,8 +16,43 @@ class aboutBirthdayMarkerPage extends StatelessWidget {
       appBar: AppBar(title: Text(s.about)),
       body: StretchListView(
         padding: const EdgeInsets.all(16),
+        // Icon und Credits unten, gleiten beim Ziehen mit
+        footer: SafeArea(
+          top: false,
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              // App Icon
+              Padding(
+                padding: const EdgeInsets.only(top: 16),
+                child: Center(
+                  child: ClipRRect(
+                    borderRadius: BorderRadius.circular(20),
+                    child: const AppIconImage(size: 72),
+                  ),
+                ),
+              ),
+
+              // Credits Footer
+              Padding(
+                padding: const EdgeInsets.only(bottom: 24, top: 8),
+                child: Row(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: [
+                    Icon(Icons.copyright, size: 16, color: Colors.grey.shade500),
+                    const SizedBox(width: 6),
+                    Text(
+                      s.createdBy,
+                      style: TextStyle(fontSize: 13, color: Colors.grey.shade500),
+                    ),
+                  ],
+                ),
+              ),
+            ],
+          ),
+        ),
         children: [
-          // Links Row: GitHub + IzzyOnDroid
+          // Links Row: GitHub + F-Droid
           Row(
             children: [
               Expanded(
@@ -26,7 +61,7 @@ class aboutBirthdayMarkerPage extends StatelessWidget {
                   label: 'GitHub',
                   onTap:
                       () => openExternalUrl(
-                        'https://github.com/ysahl1/BirthdayKeep',
+                        'https://github.com/DaStranga/BirthdayKeep',
                       ),
                 ),
               ),
@@ -34,10 +69,10 @@ class aboutBirthdayMarkerPage extends StatelessWidget {
               Expanded(
                 child: _linkButton(
                   context,
-                  label: 'IzzyOnDroid',
+                  label: 'F-Droid',
                   onTap:
                       () => openExternalUrl(
-                        'https://apt.izzysoft.de/packages/com.ysahl1.birthdaykeep',
+                        'https://f-droid.org/packages/com.ysahl1.birthdaykeep/',
                       ),
                 ),
               ),
@@ -58,7 +93,7 @@ class aboutBirthdayMarkerPage extends StatelessWidget {
               ),
               onTap:
                   () => openExternalUrl(
-                    'https://github.com/ysahl1/BirthdayKeep/blob/main/CHANGELOG.md',
+                    'https://github.com/DaStranga/BirthdayKeep/blob/main/CHANGELOG.md',
                   ),
             ),
           ),
@@ -71,7 +106,7 @@ class aboutBirthdayMarkerPage extends StatelessWidget {
               subtitle: Text(s.issueTrackerHint),
               onTap:
                   () => openExternalUrl(
-                    'https://github.com/ysahl1/BirthdayKeep/issues',
+                    'https://github.com/DaStranga/BirthdayKeep/issues',
                   ),
             ),
           ),
@@ -112,7 +147,7 @@ class aboutBirthdayMarkerPage extends StatelessWidget {
               leading: const Icon(Icons.volunteer_activism, size: 26),
               title: Text(s.sponsor),
               subtitle: Text(s.sponsorHint),
-              onTap: () => openExternalUrl('https://buymeacoffee.com/ysahl1'),
+              onTap: () => openExternalUrl('https://buymeacoffee.com/dastranga'),
             ),
           ),
 
@@ -122,34 +157,7 @@ class aboutBirthdayMarkerPage extends StatelessWidget {
               leading: const Icon(Icons.apps_rounded),
               title: Text(s.moreFromDeveloper),
               subtitle: Text(s.moreFromDeveloperHint),
-              onTap: () => openExternalUrl('https://github.com/ysahl1'),
-            ),
-          ),
-
-          // App Icon
-          Padding(
-            padding: const EdgeInsets.only(top: 32),
-            child: Center(
-              child: ClipRRect(
-                borderRadius: BorderRadius.circular(20),
-                child: const AppIconImage(size: 72),
-              ),
-            ),
-          ),
-
-          // Credits Footer
-          Padding(
-            padding: const EdgeInsets.only(bottom: 24, top: 8),
-            child: Row(
-              mainAxisAlignment: MainAxisAlignment.center,
-              children: [
-                Icon(Icons.copyright, size: 16, color: Colors.grey.shade500),
-                const SizedBox(width: 6),
-                Text(
-                  s.createdBy,
-                  style: TextStyle(fontSize: 13, color: Colors.grey.shade500),
-                ),
-              ],
+              onTap: () => openExternalUrl('https://github.com/DaStranga'),
             ),
           ),
         ],
@@ -206,7 +214,7 @@ class _LicensePage extends StatelessWidget {
                     ),
                   ),
                   Text(
-                    'Copyright © 2025 ysahl1\n\n'
+                    'Copyright © 2025 DaStranga\n\n'
                     'Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\n\n'
                     'The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\n\n'
                     'THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.',

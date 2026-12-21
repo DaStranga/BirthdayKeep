@@ -2,25 +2,25 @@ import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:BirthdayMarker/aboutBirthdayMarkerPage.dart';
-import 'package:BirthdayMarker/birthdayPicker.dart';
-import 'package:BirthdayMarker/calendarWidget.dart';
-import 'package:BirthdayMarker/designSettings.dart';
-import 'package:BirthdayMarker/homePage.dart';
-import 'package:BirthdayMarker/l10n/appStrings.dart';
-import 'package:BirthdayMarker/list.dart';
-import 'package:BirthdayMarker/main.dart';
-import 'package:BirthdayMarker/notificationSettings.dart';
-import 'package:BirthdayMarker/privacySettings.dart';
-import 'package:BirthdayMarker/screenLockSettings.dart';
-import 'package:BirthdayMarker/services/appSettings.dart';
-import 'package:BirthdayMarker/screens/authLockScreen.dart';
-import 'package:BirthdayMarker/screens/pinPad.dart';
-import 'package:BirthdayMarker/services/biometricService.dart';
-import 'package:BirthdayMarker/services/birthdayStore.dart';
-import 'package:BirthdayMarker/services/homeIntegration.dart';
-import 'package:BirthdayMarker/services/exportService.dart';
-import 'package:BirthdayMarker/services/notificationService.dart';
+import 'package:birthdaykeep/aboutBirthdayKeepPage.dart';
+import 'package:birthdaykeep/birthdayPicker.dart';
+import 'package:birthdaykeep/calendarWidget.dart';
+import 'package:birthdaykeep/designSettings.dart';
+import 'package:birthdaykeep/homePage.dart';
+import 'package:birthdaykeep/l10n/appStrings.dart';
+import 'package:birthdaykeep/list.dart';
+import 'package:birthdaykeep/main.dart';
+import 'package:birthdaykeep/notificationSettings.dart';
+import 'package:birthdaykeep/privacySettings.dart';
+import 'package:birthdaykeep/screenLockSettings.dart';
+import 'package:birthdaykeep/services/appSettings.dart';
+import 'package:birthdaykeep/screens/authLockScreen.dart';
+import 'package:birthdaykeep/screens/pinPad.dart';
+import 'package:birthdaykeep/services/biometricService.dart';
+import 'package:birthdaykeep/services/birthdayStore.dart';
+import 'package:birthdaykeep/services/homeIntegration.dart';
+import 'package:birthdaykeep/services/exportService.dart';
+import 'package:birthdaykeep/services/notificationService.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 BirthdayEntry _entry(
@@ -309,7 +309,7 @@ void main() {
       tester.view.devicePixelRatio = 1;
       addTearDown(tester.view.reset);
 
-      await tester.pumpWidget(_localized(const aboutBirthdayMarkerPage()));
+      await tester.pumpWidget(_localized(const aboutBirthdayKeepPage()));
       await tester.pump();
       final license = tester.getTopLeft(find.text('Lizenz')).dy;
       final credits = tester.getTopLeft(find.text('Credits')).dy;
@@ -694,14 +694,34 @@ void main() {
     });
 
     testWidgets(
-      'Über-Seite scrollt bis zum Icon, neue Kachel unter Unterstützen',
+      'Über-Seite: Icon und Erstellt von unten, gleiten mit, neue Kachel unter Unterstützen',
       (tester) async {
-        tester.view.physicalSize = const Size(412, 700);
+        tester.view.physicalSize = const Size(412, 1000);
         tester.view.devicePixelRatio = 1;
         addTearDown(tester.view.reset);
-        await tester.pumpWidget(_localized(const aboutBirthdayMarkerPage()));
+        await tester.pumpWidget(_localized(const aboutBirthdayKeepPage()));
         await tester.pump();
-        await tester.scrollUntilVisible(find.text('Erstellt von ysahl1'), 200);
+        // Bei genug Platz ganz unten am Bildschirm
+        final credits = find.text('Erstellt von DaStranga');
+        final bottom = tester.getBottomLeft(credits).dy;
+        expect(bottom, greaterThan(940));
+        // Beim Ziehen gleitet es mit, weiter als die Karte darüber
+        final card = find.text('Vom gleichen Entwickler');
+        final cardTop = tester.getTopLeft(card).dy;
+        final gesture = await tester.startGesture(
+          tester.getCenter(find.text('Unterstützen')),
+        );
+        await gesture.moveBy(const Offset(0, 40));
+        await gesture.moveBy(const Offset(0, 120));
+        await tester.pump();
+        expect(
+          tester.getBottomLeft(credits).dy - bottom,
+          greaterThan(tester.getTopLeft(card).dy - cardTop),
+        );
+        expect(tester.getTopLeft(card).dy, greaterThan(cardTop));
+        await gesture.up();
+        await tester.pumpAndSettle();
+        expect(tester.getBottomLeft(credits).dy, closeTo(bottom, 0.5));
         // Das Icon behält seine Größe und wird nicht auf die Breite gezogen
         expect(tester.getSize(find.byType(Image)).width, 72);
         // Es zeigt das gewählte App-Icon
@@ -709,16 +729,22 @@ void main() {
             tester.widget<Image>(find.byType(Image)).image as AssetImage;
         expect(image.assetName, AppIcon.balloons.asset);
         expect(
-          tester.getTopLeft(find.text('Vom gleichen Entwickler')).dy,
+          tester.getTopLeft(card).dy,
           greaterThan(tester.getTopLeft(find.text('Unterstützen')).dy),
         );
+        // Auf kleinen Bildschirmen folgt es der Liste und ist erreichbar
+        tester.view.physicalSize = const Size(412, 600);
+        await tester.pump();
+        await tester.drag(find.byType(Scrollable), const Offset(0, -400));
+        await tester.pumpAndSettle();
+        expect(tester.getBottomLeft(credits).dy, lessThanOrEqualTo(600));
       },
     );
 
     testWidgets('AMOLED färbt den dunklen Hintergrund schwarz', (tester) async {
       AppSettings.instance.themeMode = ThemeMode.dark;
       AppSettings.instance.amoled = true;
-      await tester.pumpWidget(BirthdayMarkerApp());
+      await tester.pumpWidget(BirthdayKeepApp());
       await tester.pumpAndSettle();
       final context = tester.element(find.byIcon(Icons.add));
       expect(Theme.of(context).scaffoldBackgroundColor, Colors.black);

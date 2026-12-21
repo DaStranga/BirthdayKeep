@@ -1,6 +1,6 @@
-import 'package:BirthdayMarker/l10n/appStrings.dart';
-import 'package:BirthdayMarker/services/appSettings.dart';
-import 'package:BirthdayMarker/services/biometricService.dart';
+import 'package:birthdaykeep/l10n/appStrings.dart';
+import 'package:birthdaykeep/services/appSettings.dart';
+import 'package:birthdaykeep/services/biometricService.dart';
 import 'package:flutter/material.dart';
 
 /* =========================

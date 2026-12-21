@@ -1,10 +1,10 @@
-import 'package:BirthdayMarker/stretchListView.dart';
+import 'package:birthdaykeep/stretchListView.dart';
 import 'package:flutter/material.dart';
-import 'package:BirthdayMarker/l10n/appStrings.dart';
-import 'package:BirthdayMarker/privacySettings.dart';
-import 'package:BirthdayMarker/designSettings.dart';
-import 'package:BirthdayMarker/notificationSettings.dart';
-import 'package:BirthdayMarker/aboutBirthdayMarkerPage.dart';
+import 'package:birthdaykeep/l10n/appStrings.dart';
+import 'package:birthdaykeep/privacySettings.dart';
+import 'package:birthdaykeep/designSettings.dart';
+import 'package:birthdaykeep/notificationSettings.dart';
+import 'package:birthdaykeep/aboutBirthdayKeepPage.dart';
 
 class SettingsPage extends StatefulWidget {
   final ValueNotifier<ThemeMode> themeNotifier;
@@ -60,7 +60,7 @@ class _SettingsPageState extends State<SettingsPage> {
             context,
             Icons.info_outline,
             s.about,
-            const aboutBirthdayMarkerPage(),
+            const aboutBirthdayKeepPage(),
           ),
         ],
       ),

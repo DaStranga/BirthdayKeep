@@ -1,9 +1,9 @@
-import 'package:BirthdayMarker/l10n/appStrings.dart';
-import 'package:BirthdayMarker/services/appSettings.dart';
-import 'package:BirthdayMarker/services/birthdayStore.dart';
-import 'package:BirthdayMarker/services/homeIntegration.dart';
-import 'package:BirthdayMarker/services/notificationService.dart';
-import 'package:BirthdayMarker/stretchListView.dart';
+import 'package:birthdaykeep/l10n/appStrings.dart';
+import 'package:birthdaykeep/services/appSettings.dart';
+import 'package:birthdaykeep/services/birthdayStore.dart';
+import 'package:birthdaykeep/services/homeIntegration.dart';
+import 'package:birthdaykeep/services/notificationService.dart';
+import 'package:birthdaykeep/stretchListView.dart';
 import 'package:flutter/material.dart';
 
 class NotificationSettingsPage extends StatefulWidget {

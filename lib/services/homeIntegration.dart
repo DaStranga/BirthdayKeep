@@ -1,5 +1,5 @@
 import 'dart:io';
-import 'package:BirthdayMarker/services/appSettings.dart';
+import 'package:birthdaykeep/services/appSettings.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 

@@ -7,19 +7,19 @@
 A local, privacy-friendly birthday reminder for Android.<br>
 No account, no tracking, no cloud: all data stays on your device.
 
-[![Latest release](https://img.shields.io/github/v/release/ysahl1/BirthdayKeep?label=version&color=3d8bff)](https://github.com/ysahl1/BirthdayKeep/releases/latest)
+[![Latest release](https://img.shields.io/github/v/release/DaStranga/BirthdayKeep?label=version&color=3d8bff)](https://github.com/DaStranga/BirthdayKeep/releases/latest)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 ![Android 7.0+](https://img.shields.io/badge/Android-7.0%2B-3ddc84?logo=android&logoColor=white)
 [![Changelog](https://img.shields.io/badge/changelog-what's%20new-orange)](CHANGELOG.md)
-[![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-ffdd00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/ysahl1)
+[![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-ffdd00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/dastranga)
 
 </div>
 
 ## Download
 
-[![Download APK](https://img.shields.io/badge/Download-APK-3d8bff?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ysahl1/BirthdayKeep/releases/latest/download/BirthdayKeep-arm64-v8a.apk)
+[![Download APK](https://img.shields.io/badge/Download-APK-3d8bff?style=for-the-badge&logo=android&logoColor=white)](https://github.com/DaStranga/BirthdayKeep/releases/latest/download/BirthdayKeep-arm64-v8a.apk)
 [![Get it on IzzyOnDroid](https://img.shields.io/badge/Get%20it%20on-IzzyOnDroid-2e7d32?style=for-the-badge&logo=fdroid&logoColor=white)](https://apt.izzysoft.de/packages/com.ysahl1.birthdaykeep)<br>
-[![Get it on Obtainium](https://img.shields.io/badge/Get%20it%20on-Obtainium-6a1b9a?style=for-the-badge&logo=obtainium&logoColor=white)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/ysahl1/BirthdayKeep)
+[![Get it on Obtainium](https://img.shields.io/badge/Get%20it%20on-Obtainium-6a1b9a?style=for-the-badge&logo=obtainium&logoColor=white)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/DaStranga/BirthdayKeep)
 [![Get it on F-Droid](https://img.shields.io/badge/Get%20it%20on-F--Droid-1976d2?style=for-the-badge&logo=fdroid&logoColor=white)](https://f-droid.org/packages/com.ysahl1.birthdaykeep/)
 
 **APK:** tap the button, confirm the download, open the file and allow
@@ -109,7 +109,7 @@ first. Details in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Bugs and feedback
 
-Found a bug or have an idea? [Open an issue](https://github.com/ysahl1/BirthdayKeep/issues/new/choose),
+Found a bug or have an idea? [Open an issue](https://github.com/DaStranga/BirthdayKeep/issues/new/choose),
 there are short forms for bug reports and feature requests.
 
 ## License

@@ -1,7 +1,7 @@
 # Changelog
 
 All changes to BirthdayKeep, newest first. Downloads are on the
-[Releases](https://github.com/ysahl1/BirthdayKeep/releases) page.
+[Releases](https://github.com/DaStranga/BirthdayKeep/releases) page.
 
 ## 1.0.0 – 2026-12-21
 
@@ -22,6 +22,7 @@ First public release.
 
 How BirthdayKeep came together before the first release, newest first.
 
+- 2026-12-21 – New GitHub name DaStranga, internal names changed from "Birthday Marker" to "BirthdayKeep", F-Droid link on the About page, app icon and credits at the bottom of the About page
 - 2026-12-21 – Changelog, IzzyOnDroid link, new screenshots and README
 - 2026-11-26 – Faster, smoother app start; launch screen in the app's colors
 - 2026-11-23 – Balloons as default icon, colored shortcuts, reset all settings, chosen icon on the About page

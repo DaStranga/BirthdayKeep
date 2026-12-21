@@ -1,6 +1,6 @@
 import 'dart:math';
-import 'package:BirthdayMarker/calendarWidget.dart';
-import 'package:BirthdayMarker/l10n/appStrings.dart';
+import 'package:birthdaykeep/calendarWidget.dart';
+import 'package:birthdaykeep/l10n/appStrings.dart';
 import 'package:flutter/material.dart';
 
 typedef BirthdayPick = ({DateTime date, bool yearKnown});

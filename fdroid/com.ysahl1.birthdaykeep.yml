@@ -1,20 +1,20 @@
 Categories:
   - Calendar & Agenda
 License: MIT
-AuthorName: ysahl1
-SourceCode: https://github.com/ysahl1/BirthdayKeep
-IssueTracker: https://github.com/ysahl1/BirthdayKeep/issues
-Changelog: https://github.com/ysahl1/BirthdayKeep/blob/main/CHANGELOG.md
-Donate: https://buymeacoffee.com/ysahl1
+AuthorName: DaStranga
+SourceCode: https://github.com/DaStranga/BirthdayKeep
+IssueTracker: https://github.com/DaStranga/BirthdayKeep/issues
+Changelog: https://github.com/DaStranga/BirthdayKeep/blob/main/CHANGELOG.md
+Donate: https://buymeacoffee.com/dastranga
 
 AutoName: BirthdayKeep
 
 RepoType: git
-Repo: https://github.com/ysahl1/BirthdayKeep.git
+Repo: https://github.com/DaStranga/BirthdayKeep.git
 
 Builds:
   - versionName: 1.0.0
-    versionCode: 1004
+    versionCode: 1005
     commit: v1.0.0
     output: build/app/outputs/flutter-apk/app-armeabi-v7a-release.apk
     srclibs:
@@ -39,7 +39,7 @@ Builds:
       - $$flutter$$/bin/flutter build apk --release --split-per-abi --target-platform=android-arm
 
   - versionName: 1.0.0
-    versionCode: 2004
+    versionCode: 2005
     commit: v1.0.0
     output: build/app/outputs/flutter-apk/app-arm64-v8a-release.apk
     srclibs:
@@ -64,7 +64,7 @@ Builds:
       - $$flutter$$/bin/flutter build apk --release --split-per-abi --target-platform=android-arm64
 
   - versionName: 1.0.0
-    versionCode: 4004
+    versionCode: 4005
     commit: v1.0.0
     output: build/app/outputs/flutter-apk/app-x86_64-release.apk
     srclibs:
@@ -96,4 +96,4 @@ VercodeOperation:
   - '%c + 4000'
 UpdateCheckData: pubspec.yaml|version:\s.+\+(\d+)|.|version:\s(.+)\+
 CurrentVersion: 1.0.0
-CurrentVersionCode: 4004
+CurrentVersionCode: 4005

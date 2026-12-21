@@ -1,6 +1,6 @@
-import 'package:BirthdayMarker/l10n/appStrings.dart';
-import 'package:BirthdayMarker/main.dart';
-import 'package:BirthdayMarker/stretchListView.dart';
+import 'package:birthdaykeep/l10n/appStrings.dart';
+import 'package:birthdaykeep/main.dart';
+import 'package:birthdaykeep/stretchListView.dart';
 import 'package:flutter/material.dart';
 
 /* =========================

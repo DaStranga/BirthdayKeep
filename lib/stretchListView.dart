@@ -15,12 +15,15 @@ class StretchListView extends StatefulWidget {
   final EdgeInsetsGeometry? padding;
   final int itemCount;
   final IndexedWidgetBuilder itemBuilder;
+  // Steht unten am Bildschirm, solange Platz ist, und gleitet mit
+  final Widget? footer;
   final int Function(int index) _gapIndex;
 
   StretchListView({
     super.key,
     this.controller,
     this.padding,
+    this.footer,
     required List<Widget> children,
   }) : itemCount = children.length,
        itemBuilder = ((_, i) => children[i]),
@@ -30,6 +33,7 @@ class StretchListView extends StatefulWidget {
     super.key,
     this.controller,
     this.padding,
+    this.footer,
     required this.itemCount,
     required this.itemBuilder,
   }) : _gapIndex = _sameIndex;
@@ -83,30 +87,58 @@ class _StretchListViewState extends State<StretchListView> {
     super.dispose();
   }
 
+  // Je weiter unten ein Eintrag steht, desto weiter gleitet er beim Ziehen
+  Widget _glide(int gapIndex, Widget child) => ValueListenableBuilder<double>(
+    valueListenable: _overscroll,
+    builder:
+        (_, overscroll, child) => Transform.translate(
+          offset: Offset(
+            0,
+            overscroll * StretchListView._gapFactor * gapIndex,
+          ),
+          child: child,
+        ),
+    child: child,
+  );
+
+  Widget _item(BuildContext context, int i) =>
+      _glide(widget._gapIndex(i), widget.itemBuilder(context, i));
+
   @override
   Widget build(BuildContext context) {
-    return ListView.builder(
+    const physics = BouncingScrollPhysics(
+      parent: AlwaysScrollableScrollPhysics(),
+    );
+    final footer = widget.footer;
+    if (footer == null) {
+      return ListView.builder(
+        controller: _controller,
+        physics: physics,
+        padding: widget.padding,
+        itemCount: widget.itemCount,
+        itemBuilder: _item,
+      );
+    }
+    return CustomScrollView(
       controller: _controller,
-      physics: const BouncingScrollPhysics(
-        parent: AlwaysScrollableScrollPhysics(),
-      ),
-      padding: widget.padding,
-      itemCount: widget.itemCount,
-      itemBuilder:
-          (context, i) => ValueListenableBuilder<double>(
-            valueListenable: _overscroll,
-            builder:
-                (_, overscroll, child) => Transform.translate(
-                  offset: Offset(
-                    0,
-                    overscroll *
-                        StretchListView._gapFactor *
-                        widget._gapIndex(i),
-                  ),
-                  child: child,
-                ),
-            child: widget.itemBuilder(context, i),
+      physics: physics,
+      slivers: [
+        SliverPadding(
+          padding: widget.padding ?? EdgeInsets.zero,
+          sliver: SliverList.builder(
+            itemCount: widget.itemCount,
+            itemBuilder: _item,
           ),
+        ),
+        // Füllt den Rest der Seite, ist die Liste länger, folgt er ihr
+        SliverFillRemaining(
+          hasScrollBody: false,
+          child: Align(
+            alignment: Alignment.bottomCenter,
+            child: _glide(widget._gapIndex(widget.itemCount), footer),
+          ),
+        ),
+      ],
     );
   }
 }
