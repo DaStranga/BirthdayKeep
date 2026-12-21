@@ -229,6 +229,15 @@ void main() {
 
     // Vorschau für die Auswahl in der App und Icon für ältere Android-Versionen
     _write('assets/icon/app_icon_${icon.name}.png', _resize(full, 256));
+    // Ballons sind das Standard-Icon, also auch das Icon im Store
+    if (icon.name == 'balloons') {
+      for (final lang in ['en-US', 'de-DE']) {
+        _write(
+          'fastlane/metadata/android/$lang/images/icon.png',
+          _resize(full, 512),
+        );
+      }
+    }
     legacy.forEach(
       (density, size) =>
           _write('$_res/mipmap-$density/$name.png', _resize(full, size)),

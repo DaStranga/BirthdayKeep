@@ -17,7 +17,7 @@ class aboutBirthdayMarkerPage extends StatelessWidget {
       body: StretchListView(
         padding: const EdgeInsets.all(16),
         children: [
-          // Links Row: GitHub + F-Droid
+          // Links Row: GitHub + IzzyOnDroid
           Row(
             children: [
               Expanded(
@@ -34,10 +34,10 @@ class aboutBirthdayMarkerPage extends StatelessWidget {
               Expanded(
                 child: _linkButton(
                   context,
-                  label: 'F-Droid',
+                  label: 'IzzyOnDroid',
                   onTap:
                       () => openExternalUrl(
-                        'https://f-droid.org/packages/com.ysahl1.birthdaykeep/',
+                        'https://apt.izzysoft.de/packages/com.ysahl1.birthdaykeep',
                       ),
                 ),
               ),
@@ -58,7 +58,7 @@ class aboutBirthdayMarkerPage extends StatelessWidget {
               ),
               onTap:
                   () => openExternalUrl(
-                    'https://github.com/ysahl1/BirthdayKeep/releases',
+                    'https://github.com/ysahl1/BirthdayKeep/blob/main/CHANGELOG.md',
                   ),
             ),
           ),

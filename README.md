@@ -1,55 +1,69 @@
+<div align="center">
+
+<img src="assets/icon/app_icon_balloons.png" width="96" alt="BirthdayKeep icon">
 
 # BirthdayKeep
 
-BirthdayKeep is a local and privacy-friendly app for managing birthdays.
-No accounts, no tracking, no cloud — all data stays on your device.
+A local, privacy-friendly birthday reminder for Android.<br>
+No account, no tracking, no cloud: all data stays on your device.
+
+[![Latest release](https://img.shields.io/github/v/release/ysahl1/BirthdayKeep?label=version&color=5e17eb)](https://github.com/ysahl1/BirthdayKeep/releases/latest)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Android 7.0+](https://img.shields.io/badge/Android-7.0%2B-3ddc84?logo=android&logoColor=white)
+
+</div>
 
 ## Download
 
 [![Download APK](https://img.shields.io/badge/Download-APK-5e17eb?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ysahl1/BirthdayKeep/releases/latest/download/BirthdayKeep-arm64-v8a.apk)
+[![Get it on IzzyOnDroid](https://img.shields.io/badge/Get%20it%20on-IzzyOnDroid-1976d2?style=for-the-badge&logo=fdroid&logoColor=white)](https://apt.izzysoft.de/packages/com.ysahl1.birthdaykeep)
 
-| Device | Direct download |
-|---|---|
-| Most phones (64-bit, since about 2017) | [BirthdayKeep-arm64-v8a.apk](https://github.com/ysahl1/BirthdayKeep/releases/latest/download/BirthdayKeep-arm64-v8a.apk) |
-| Older phones (32-bit) | [BirthdayKeep-armeabi-v7a.apk](https://github.com/ysahl1/BirthdayKeep/releases/latest/download/BirthdayKeep-armeabi-v7a.apk) |
-| Emulators and x86 devices | [BirthdayKeep-x86_64.apk](https://github.com/ysahl1/BirthdayKeep/releases/latest/download/BirthdayKeep-x86_64.apk) |
+**APK:** tap the button, confirm the download, open the file and allow
+"Install unknown apps" for your browser once.
 
-All versions: [https://github.com/ysahl1/BirthdayKeep/releases](https://github.com/ysahl1/BirthdayKeep/releases)
+**IzzyOnDroid:** gets you automatic updates. Droid-ify and Neo Store come with
+the IzzyOnDroid repository; in the F-Droid app, add it under
+Settings → Repositories.
 
-***
+## Screenshots
+
+<p align="center">
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/1.png" width="200" alt="Birthday list">
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/2.png" width="200" alt="Adding a new birthday">
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/3.png" width="200" alt="Calendar view">
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/4.png" width="200" alt="Choosing an app icon in dark mode">
+</p>
 
 ## Features
 
-	•	Add, edit, and delete birthdays
-	•	View age, next birthday, and remaining days
-	•	Configurable notifications (e.g. X days before, specific time)
-	•	Light/Dark mode (optional system theme)
-	•	Search and sorting by name, date, or upcoming birthday
-	•	Calendar view of all birthdays
-	•	Optional data import/export
-
-***
+- Birthday list with age and days remaining, month headers, search and sorting
+- Favorites with a star, plus a favorites-only filter
+- Swipe left to delete (with undo), swipe right to mark a favorite
+- Calendar view of the month
+- Reminders on the day or up to 14 days before, with a time per person
+- Exclude single people from reminders, birth year optional
+- Home screen widgets (2x2 and 4x2), Quick Settings tiles and app shortcuts
+- App lock with PIN, fingerprint or face unlock
+- Export as TXT or PDF, JSON backup and restore, import from a text file
+- Light, dark, AMOLED and system theme, theme colors, four app icons
+- German and English
 
 ## Privacy
 
-	•	All birthday data is stored exclusively locally on your device
-	•	There is no external server communication, tracking, or analytics
-	•	Exported files may contain sensitive data — handling them is entirely the user’s responsibility
+- All birthdays are stored only on your device
+- No server, no tracking, no analytics, no ads
+- Exported files and backups are not encrypted, so keep them somewhere safe
 
-***
+## Changelog
 
-## Installation
+See [CHANGELOG.md](CHANGELOG.md).
 
-### Android
+## Building
 
-	•	Download the APK (see Download above) or from Releases:
-    https://github.com/ysahl1/BirthdayKeep/releases
-	•	Transfer the APK to your device and install it
-    (You may need to enable “Install from unknown sources”)
- 	•   Or install it from F-Droid:
-    https://f-droid.org/packages/com.ysahl1.birthdaykeep/
+BirthdayKeep is written in Flutter (plain `ValueNotifier` and
+`SharedPreferences`, no extra state management). Android 7.0 or newer.
 
-### Building a signed release
+### Signed release
 
     keytool -genkey -v -keystore android/birthdaykeep.jks -keyalg RSA -keysize 4096 -validity 10000 -alias birthdaykeep
 
@@ -64,104 +78,29 @@ Without this file, `flutter build apk --release` produces an unsigned APK.
 
 ### Publishing a release
 
-    flutter build apk --release --split-per-abi
+    flutter build apk --release --split-per-abi --target-platform=android-arm64
 
-Rename the three files in `build/app/outputs/flutter-apk/` to
-`BirthdayKeep-arm64-v8a.apk`, `BirthdayKeep-armeabi-v7a.apk` and
-`BirthdayKeep-x86_64.apk` and attach them to a new GitHub release. The download
-links above always point to the latest release.
-
-## Usage
-
-	•	All birthday data is stored exclusively locally on your device
-	•	There is no external server communication, tracking, or analytics
-	•	Exported files may contain sensitive data — handling them is entirely the user’s responsibility
-
-***
-
-## Settings
-
-BirthdayKeep offers the following settings:
-
-**Privacy & Security**
-	•	Information about local data storage
-	•	(Optional) App lock via PIN/biometrics
-	•	Data export/import (TXT or PDF export, JSON backup)
-	•	Backup functionality
-
-**Notifications**
-	•	Date templates (e.g. 0 / 1 / 3 / 7 / 14 days before)
-	•	Automated notifications
-	•	Birthday filtering
-
-**Design**
-	•	Light / Dark / System theme
-	•	Language selection
-
-**About BirthdayKeep**
-	•	App version
-	•	License
-	•	Links (repository, issue tracker, privacy policy)
-	•	Buy Me a Coffee
-
-
-***
-
-## Roadmap / Forseeable Features
-
-	•	Multi-language support (e.g. French/Spanish)
-	•	Widgets / home screen display / 3D-Touch 
-
-
-***
-
-## Tech
-
-	•	Framework: Flutter
-	•	Platforms: Android
-	•	Architecture/State Management: plain Flutter (ValueNotifier, SharedPreferences)
-	•	Minimum Requirements: Android 7.0+
-
-***
+Rename `build/app/outputs/flutter-apk/app-arm64-v8a-release.apk` to
+`BirthdayKeep-arm64-v8a.apk`, attach it to a new GitHub release and add the
+notes from `CHANGELOG.md`. The download button above always points to the
+latest release, and IzzyOnDroid picks up new releases by itself.
 
 ## Contributing
 
-Contributions are very welcome!
-	1.	Fork the repository
-	2.	Create a feature branch
-	3.	Make your changes (include tests if applicable)
-	4.	Open a pull request with a short description
+Contributions are welcome. Fork the repository, create a feature branch, and
+open a pull request with a short description. For bigger changes, open an issue
+first. Details in [CONTRIBUTING.md](CONTRIBUTING.md).
 
-Guidelines
-	•	Write clean and readable code
-	•	Follow existing style and formatting
-	•	For major changes, open an issue first to discuss your idea 
+## Bugs and feedback
 
-Details:  
-> [CONTRIBUTING.md](./CONTRIBUTING.md)
-
-***
-
-## Bugs & Feedback
-
-	•	Report bugs via GitHub Issues:
-   (https://github.com/ysahl1/BirthdayKeep/issues)
-	•	Suggestions, ideas, and questions: Issues or Discussions
-
-Please include:
-	•	App version
-	•	Platform (e.g. Android 14, device)
-	•	Steps to reproduce
-	•	Expected vs. actual behavior
-
-***
+Report bugs and ideas in [Issues](https://github.com/ysahl1/BirthdayKeep/issues).
+Please include the app version, your device and Android version, the steps to
+reproduce, and what you expected.
 
 ## License
 
-This project is licensed under the MIT license.
-See the LICENSE file for the full text.
-The app icon is generated by `tool/generate_icon.dart` and falls under the same license. The bundled Roboto font is licensed under Apache-2.0.
+MIT, see [LICENSE](LICENSE). The app icons are generated by `tool/generate_icon.dart`
+and `tool/generate_alt_icons.dart` under the same license. The bundled Roboto font
+is licensed under Apache-2.0.
 
-***
-
-Created by ysahl1
+<p align="center"><a href="https://buymeacoffee.com/ysahl1">Buy me a coffee</a></p>
