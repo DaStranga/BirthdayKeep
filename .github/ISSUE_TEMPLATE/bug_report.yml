@@ -27,7 +27,6 @@ body:
       label: Installed from
       options:
         - GitHub (APK)
-        - IzzyOnDroid
         - Built myself
     validations:
       required: true
