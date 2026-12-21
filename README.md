@@ -1,89 +1,101 @@
 <div align="center">
 
-<img src="assets/icon/app_icon_balloons.png" width="96" alt="BirthdayKeep icon">
+<img src=".github/icon.png" width="110" alt="BirthdayKeep icon">
 
 # BirthdayKeep
 
 A local, privacy-friendly birthday reminder for Android.<br>
 No account, no tracking, no cloud: all data stays on your device.
 
-[![Latest release](https://img.shields.io/github/v/release/ysahl1/BirthdayKeep?label=version&color=5e17eb)](https://github.com/ysahl1/BirthdayKeep/releases/latest)
+[![Latest release](https://img.shields.io/github/v/release/ysahl1/BirthdayKeep?label=version&color=3d8bff)](https://github.com/ysahl1/BirthdayKeep/releases/latest)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 ![Android 7.0+](https://img.shields.io/badge/Android-7.0%2B-3ddc84?logo=android&logoColor=white)
+[![Changelog](https://img.shields.io/badge/changelog-what's%20new-orange)](CHANGELOG.md)
+[![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-ffdd00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/ysahl1)
 
 </div>
 
 ## Download
 
-[![Download APK](https://img.shields.io/badge/Download-APK-5e17eb?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ysahl1/BirthdayKeep/releases/latest/download/BirthdayKeep-arm64-v8a.apk)
-[![Get it on IzzyOnDroid](https://img.shields.io/badge/Get%20it%20on-IzzyOnDroid-1976d2?style=for-the-badge&logo=fdroid&logoColor=white)](https://apt.izzysoft.de/packages/com.ysahl1.birthdaykeep)
+[![Download APK](https://img.shields.io/badge/Download-APK-3d8bff?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ysahl1/BirthdayKeep/releases/latest/download/BirthdayKeep-arm64-v8a.apk)
+[![Get it on IzzyOnDroid](https://img.shields.io/badge/Get%20it%20on-IzzyOnDroid-2e7d32?style=for-the-badge&logo=fdroid&logoColor=white)](https://apt.izzysoft.de/packages/com.ysahl1.birthdaykeep)<br>
+[![Get it on F-Droid](https://img.shields.io/badge/Get%20it%20on-F--Droid-1976d2?style=for-the-badge&logo=fdroid&logoColor=white)](https://f-droid.org/packages/com.ysahl1.birthdaykeep/)
 
 **APK:** tap the button, confirm the download, open the file and allow
 "Install unknown apps" for your browser once.
 
-**IzzyOnDroid:** gets you automatic updates. Droid-ify and Neo Store come with
-the IzzyOnDroid repository; in the F-Droid app, add it under
+**IzzyOnDroid / F-Droid:** get automatic updates. Droid-ify and Neo Store come
+with the IzzyOnDroid repository; in the F-Droid app, add it under
 Settings → Repositories.
-
-## Screenshots
-
-<p align="center">
-  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/1.png" width="200" alt="Birthday list">
-  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/2.png" width="200" alt="Adding a new birthday">
-  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/3.png" width="200" alt="Calendar view">
-  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/4.png" width="200" alt="Choosing an app icon in dark mode">
-</p>
 
 ## Features
 
-- Birthday list with age and days remaining, month headers, search and sorting
-- Favorites with a star, plus a favorites-only filter
-- Swipe left to delete (with undo), swipe right to mark a favorite
-- Calendar view of the month
-- Reminders on the day or up to 14 days before, with a time per person
-- Exclude single people from reminders, birth year optional
-- Home screen widgets (2x2 and 4x2), Quick Settings tiles and app shortcuts
-- App lock with PIN, fingerprint or face unlock
-- Export as TXT or PDF, JSON backup and restore, import from a text file
-- Light, dark, AMOLED and system theme, theme colors, four app icons
+<table>
+<tr>
+<td width="55%">
+
+### Your birthdays at a glance
+
+- Age and days remaining for everyone, grouped by month
+- Search and sort by name, date or next birthday
+- Mark favorites with a star and filter by them
+- Swipe left to delete (with undo), swipe right for a favorite
+
+</td>
+<td align="center"><img src="fastlane/metadata/android/en-US/images/phoneScreenshots/1.png" width="240" alt="Birthday list"></td>
+</tr>
+<tr>
+<td align="center"><img src="fastlane/metadata/android/en-US/images/phoneScreenshots/2.png" width="240" alt="Adding a new birthday"></td>
+<td>
+
+### Add a birthday in seconds
+
+- Name, date and a reminder time per person
+- Birth year is optional
+- Import many birthdays at once from a text file
+- Add new birthdays from the home screen widget, a Quick Settings tile or an app shortcut
+
+</td>
+</tr>
+<tr>
+<td>
+
+### Calendar and reminders
+
+- Month view with a dot on every birthday, tap a day to see who it is
+- Reminders on the day or up to 14 days before
+- Exclude single people from reminders
+- Home screen widgets (2x2 and 4x2) with the next birthdays
+
+</td>
+<td align="center"><img src="fastlane/metadata/android/en-US/images/phoneScreenshots/3.png" width="240" alt="Calendar view"></td>
+</tr>
+<tr>
+<td align="center"><img src="fastlane/metadata/android/en-US/images/phoneScreenshots/4.png" width="240" alt="Choosing an app icon in dark mode"></td>
+<td>
+
+### Make it yours
+
+- Four app icons: balloons, cake, calendar and cupcake
+- Light, dark, AMOLED black or system theme
+- Theme colors and a choice of start page
 - German and English
+
+</td>
+</tr>
+</table>
 
 ## Privacy
 
 - All birthdays are stored only on your device
 - No server, no tracking, no analytics, no ads
+- App lock with PIN, fingerprint or face unlock
+- Export as TXT or PDF, plus JSON backup and restore
 - Exported files and backups are not encrypted, so keep them somewhere safe
 
 ## Changelog
 
-See [CHANGELOG.md](CHANGELOG.md).
-
-## Building
-
-BirthdayKeep is written in Flutter (plain `ValueNotifier` and
-`SharedPreferences`, no extra state management). Android 7.0 or newer.
-
-### Signed release
-
-    keytool -genkey -v -keystore android/birthdaykeep.jks -keyalg RSA -keysize 4096 -validity 10000 -alias birthdaykeep
-
-Then create `android/key.properties` (both files stay out of git):
-
-    storeFile=birthdaykeep.jks
-    storePassword=...
-    keyAlias=birthdaykeep
-    keyPassword=...
-
-Without this file, `flutter build apk --release` produces an unsigned APK.
-
-### Publishing a release
-
-    flutter build apk --release --split-per-abi --target-platform=android-arm64
-
-Rename `build/app/outputs/flutter-apk/app-arm64-v8a-release.apk` to
-`BirthdayKeep-arm64-v8a.apk`, attach it to a new GitHub release and add the
-notes from `CHANGELOG.md`. The download button above always points to the
-latest release, and IzzyOnDroid picks up new releases by itself.
+Curious what changed? Every version is listed in the **[changelog →](CHANGELOG.md)**
 
 ## Contributing
 
@@ -93,14 +105,11 @@ first. Details in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Bugs and feedback
 
-Report bugs and ideas in [Issues](https://github.com/ysahl1/BirthdayKeep/issues).
-Please include the app version, your device and Android version, the steps to
-reproduce, and what you expected.
+Found a bug or have an idea? [Open an issue](https://github.com/ysahl1/BirthdayKeep/issues/new/choose),
+there are short forms for bug reports and feature requests.
 
 ## License
 
 MIT, see [LICENSE](LICENSE). The app icons are generated by `tool/generate_icon.dart`
 and `tool/generate_alt_icons.dart` under the same license. The bundled Roboto font
 is licensed under Apache-2.0.
-
-<p align="center"><a href="https://buymeacoffee.com/ysahl1">Buy me a coffee</a></p>

@@ -237,6 +237,22 @@ void main() {
           _resize(full, 512),
         );
       }
+      // README-Icon mit runden Ecken wie in der App
+      final rounded = full.clone();
+      final corners = img.Image(width: full.width, height: full.height);
+      img.fillRect(
+        corners,
+        x1: 0,
+        y1: 0,
+        x2: full.width - 1,
+        y2: full.height - 1,
+        radius: (full.width * 0.225).round(),
+        color: img.ColorRgba8(255, 255, 255, 255),
+      );
+      for (final p in rounded) {
+        p.a = corners.getPixel(p.x, p.y).r;
+      }
+      _write('.github/icon.png', _resize(rounded, 256));
     }
     legacy.forEach(
       (density, size) =>

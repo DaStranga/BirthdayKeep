@@ -1,1 +1,1 @@
-Balloons as the new default icon, the chosen icon on the about page, colored long-press shortcuts, reset all settings to defaults (birthdays are kept) and a faster, smoother app start.
+First public release: birthday list with favorites and swipe actions, calendar, reminders up to 14 days before, widgets, Quick Settings tiles, app lock, TXT/PDF export, backup and restore, four app icons, dark and AMOLED mode, German and English.
